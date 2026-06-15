@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///C:/Users/PC/Downloads/nevs-tyres-v2-clean.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TyrePro Durban – Get a Quote</title>
+<!-- EmailJS via REST API - no CDN needed -->
+<link href="./TyrePro Durban – Get a Quote_files/css2" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#E8180C;--dark-red:#B01008;--black:#0A0A0A;--charcoal:#161616;
+  --card:#1E1E1E;--border:#2a2a2a;--white:#FFFFFF;--muted:#777;
+  --green:#22C55E;--amber:#F59E0B;--blue:#3B82F6;
+}
+body{background:var(--black);font-family:'DM Sans',sans-serif;min-height:100vh;
+  display:flex;align-items:flex-start;justify-content:center;padding:20px;
+  background-image:radial-gradient(ellipse at 15% 10%,rgba(232,24,12,0.10) 0%,transparent 55%),
+  radial-gradient(ellipse at 85% 90%,rgba(232,24,12,0.06) 0%,transparent 50%);}
+.wrap{width:100%;max-width:560px;}
+
+/* HEADER */
+.header{background:var(--red);border-radius:16px 16px 0 0;padding:26px 28px 22px;position:relative;overflow:hidden;}
+.header::before{content:'';position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,0.07);}
+.logo-row{display:flex;align-items:center;gap:14px;position:relative;z-index:1;}
+.logo-circle{width:50px;height:50px;background:var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;border:3px solid rgba(255,255,255,0.18);flex-shrink:0;}
+.brand{font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:900;color:#fff;letter-spacing:1px;line-height:1;}
+.brand-sub{font-size:11px;color:rgba(255,255,255,0.72);letter-spacing:2.5px;text-transform:uppercase;margin-top:3px;}
+.header-tag{margin-top:14px;font-size:14px;color:rgba(255,255,255,0.88);font-weight:500;position:relative;z-index:1;}
+.header-details{margin-top:12px;display:flex;flex-direction:column;gap:5px;position:relative;z-index:1;}
+.hd-item{font-size:12px;color:rgba(255,255,255,0.85);display:flex;align-items:center;gap:6px;font-weight:500;}
+
+/* TABS */
+.tabs{display:flex;background:var(--charcoal);border-bottom:1px solid var(--border);}
+.tab{flex:1;padding:14px;text-align:center;font-size:13px;font-weight:600;letter-spacing:.5px;
+  color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;transition:all .2s;}
+.tab.active{color:var(--red);border-bottom-color:var(--red);}
+
+/* PANELS */
+.panel{display:none;padding:24px 28px 28px;animation:fadeIn .3s ease both;}
+.panel.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* SECTION LABEL */
+.slabel{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:10px;}
+
+/* TYRE PICKER */
+.picker-box{background:var(--black);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:20px;}
+.tyre-display{text-align:center;font-family:'Barlow Condensed',sans-serif;font-size:38px;font-weight:800;
+  color:#fff;letter-spacing:3px;margin-bottom:14px;min-height:48px;line-height:1.1;}
+.tyre-display .accent{color:var(--red);}
+.size-row{display:grid;grid-template-columns:1fr 18px 1fr 24px 1fr;align-items:end;gap:6px;}
+.sep{color:var(--muted);font-weight:800;font-size:20px;text-align:center;padding-bottom:10px;}
+.sel-g{display:flex;flex-direction:column;gap:5px;}
+.sel-g label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700;}
+select{width:100%;background:#111;border:1.5px solid var(--border);border-radius:8px;color:#fff;
+  padding:10px 8px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;cursor:pointer;
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 10px center;transition:border-color .2s;}
+select:focus{outline:none;border-color:var(--red);}
+select option{background:#111;}
+
+/* STOCK RESULTS */
+.stock-area{margin-bottom:20px;}
+.stock-grid{display:flex;flex-direction:column;gap:10px;}
+.stock-card{background:var(--black);border:1.5px solid var(--border);border-radius:10px;padding:14px 16px;
+  cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:14px;}
+.stock-card:hover{border-color:var(--red);transform:translateX(3px);}
+.stock-card.selected{border-color:var(--red);background:rgba(232,24,12,0.08);}
+.sel-dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;transition:all .2s;display:flex;align-items:center;justify-content:center;}
+.stock-card.selected .sel-dot{background:var(--red);border-color:var(--red);}
+.stock-card.selected .sel-dot::after{content:'✓';font-size:10px;color:#fff;font-weight:800;}
+.stock-info{flex:1;}
+.stock-brand{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;color:#fff;}
+.stock-meta{font-size:12px;color:var(--muted);margin-top:2px;}
+.stock-price-col{text-align:right;flex-shrink:0;}
+.stock-price{font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:800;color:var(--red);}
+.stock-price-note{font-size:10px;color:var(--muted);margin-top:1px;}
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;margin-top:4px;}
+.badge-budget{background:rgba(34,197,94,0.15);color:var(--green);}
+.badge-mid{background:rgba(245,158,11,0.15);color:var(--amber);}
+.badge-premium{background:rgba(232,24,12,0.15);color:var(--red);}
+.no-stock{background:var(--black);border:1.5px dashed var(--border);border-radius:10px;padding:20px;text-align:center;}
+.no-stock p{color:var(--muted);font-size:14px;}
+
+/* FORM */
+.form-stack{display:flex;flex-direction:column;gap:13px;margin-bottom:20px;}
+.field{display:flex;flex-direction:column;gap:5px;}
+.field label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700;}
+input[type=text],input[type=tel],input[type=email],input[type=number],input[type=password],textarea{
+  background:var(--black);border:1.5px solid var(--border);border-radius:8px;color:#fff;
+  padding:11px 14px;font-family:'DM Sans',sans-serif;font-size:15px;transition:border-color .2s;width:100%;}
+input:focus,textarea:focus{outline:none;border-color:var(--red);}
+input::placeholder,textarea::placeholder{color:#3a3a3a;}
+textarea{resize:none;height:68px;}
+.req{color:var(--red);}
+
+/* PREF */
+.pref-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;}
+.pref-btn{border:1.5px solid var(--border);background:var(--black);border-radius:10px;padding:12px;
+  cursor:pointer;text-align:center;transition:all .2s;color:var(--muted);font-size:13px;font-weight:600;
+  display:flex;flex-direction:column;align-items:center;gap:5px;}
+.pref-btn .pi{font-size:22px;}
+.pref-btn:hover,.pref-btn.active{border-color:var(--red);background:rgba(232,24,12,0.1);color:#fff;}
+
+/* SELECTED SUMMARY */
+.selected-summary{background:rgba(232,24,12,0.08);border:1.5px solid rgba(232,24,12,0.3);
+  border-radius:10px;padding:14px 16px;margin-bottom:20px;display:none;}
+.ss-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:8px;}
+.ss-row{display:flex;justify-content:space-between;align-items:center;}
+.ss-item{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:700;color:#fff;}
+.ss-price{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;color:var(--red);}
+
+/* SUBMIT */
+.btn-submit{width:100%;background:var(--red);color:#fff;border:none;border-radius:10px;padding:16px;
+  font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;letter-spacing:1.5px;cursor:pointer;
+  transition:background .2s,transform .1s;display:flex;align-items:center;justify-content:center;gap:10px;}
+.btn-submit:hover{background:var(--dark-red);}
+.btn-submit:active{transform:scale(.98);}
+.btn-submit:disabled{background:#333;color:var(--muted);cursor:not-allowed;}
+.foot{text-align:center;font-size:11px;color:#2e2e2e;margin-top:16px;}
+
+/* QUANTITY & SERVICES */
+.qty-row{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.qty-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700;min-width:80px;}
+.qty-controls{display:flex;align-items:center;gap:0;}
+.qty-btn{width:36px;height:36px;background:#141414;border:1.5px solid var(--border);color:#fff;
+  font-size:18px;font-weight:700;cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;}
+.qty-btn:first-child{border-radius:8px 0 0 8px;}
+.qty-btn:last-child{border-radius:0 8px 8px 0;}
+.qty-btn:hover{background:var(--red);border-color:var(--red);}
+.qty-num{width:48px;height:36px;background:#111;border-top:1.5px solid var(--border);
+  border-bottom:1.5px solid var(--border);border-left:none;border-right:none;
+  color:#fff;font-size:16px;font-weight:700;text-align:center;font-family:'DM Sans',sans-serif;}
+.qty-num:focus{outline:none;}
+
+.services-select{background:var(--black);border:1px solid var(--border);border-radius:12px;
+  padding:16px;margin-bottom:20px;}
+.svc-item{display:flex;align-items:center;justify-content:space-between;
+  padding:10px 0;border-bottom:1px solid #1a1a1a;}
+.svc-item:last-child{border-bottom:none;}
+.svc-left{display:flex;align-items:center;gap:10px;}
+.svc-check{width:20px;height:20px;accent-color:var(--red);cursor:pointer;}
+.svc-name{font-size:14px;color:#fff;font-weight:500;}
+.svc-note{font-size:11px;color:var(--muted);margin-top:2px;}
+.svc-price{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;color:var(--red);}
+.svc-free{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;color:var(--green);}
+
+/* QUOTE SUMMARY */
+.quote-summary{background:#0a0a0a;border:1.5px solid rgba(232,24,12,0.3);border-radius:12px;
+  padding:18px;margin-bottom:20px;display:none;}
+.qs-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--red);
+  font-weight:700;margin-bottom:14px;}
+.qs-line{display:flex;justify-content:space-between;align-items:center;
+  padding:6px 0;border-bottom:1px solid #1a1a1a;font-size:13px;}
+.qs-line:last-child{border-bottom:none;}
+.qs-line-label{color:var(--muted);}
+.qs-line-val{color:#fff;font-weight:600;}
+.qs-line-free{color:var(--green);font-weight:700;}
+.qs-total{display:flex;justify-content:space-between;align-items:center;
+  padding:12px 0 0;margin-top:8px;border-top:2px solid var(--red);}
+.qs-total-label{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;color:#fff;letter-spacing:1px;}
+.qs-total-val{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:900;color:var(--red);}
+
+/* SENDING STATE */
+.btn-sending{background:#333 !important;cursor:not-allowed !important;}
+.send-status{text-align:center;font-size:13px;margin-top:10px;display:none;}
+.send-status.success{color:var(--green);}
+.send-status.error{color:var(--red);}
+
+/* SUCCESS */
+.success{display:none;padding:40px 28px;text-align:center;animation:fadeIn .4s ease both;}
+.s-icon{font-size:60px;margin-bottom:16px;}
+.s-title{font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:800;color:#fff;margin-bottom:8px;}
+.s-sub{color:var(--muted);font-size:15px;line-height:1.6;}
+.s-size{display:inline-block;background:rgba(232,24,12,0.12);border:1.5px solid var(--red);color:var(--red);
+  font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;padding:8px 22px;
+  border-radius:8px;margin:14px 0;letter-spacing:2px;}
+.btn-again{margin-top:20px;background:transparent;border:1.5px solid var(--border);color:var(--muted);
+  border-radius:8px;padding:11px 26px;font-family:'DM Sans',sans-serif;font-size:14px;cursor:pointer;transition:all .2s;}
+.btn-again:hover{border-color:var(--red);color:#fff;}
+
+/* CARD WRAP */
+.card-wrap{background:var(--charcoal);border:1px solid var(--border);border-radius:0 0 16px 16px;overflow:hidden;}
+
+/* ═══════════════════════════════════════
+   ADMIN STYLES
+═══════════════════════════════════════ */
+.admin-login{padding:28px;}
+.admin-title{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;color:#fff;margin-bottom:6px;}
+.admin-sub{font-size:13px;color:var(--muted);margin-bottom:20px;}
+.admin-content{display:none;padding:0;}
+
+/* Admin sub-tabs */
+.admin-tabs{display:flex;border-bottom:1px solid var(--border);background:#111;}
+.admin-tab{flex:1;padding:12px 8px;text-align:center;font-size:12px;font-weight:600;letter-spacing:.5px;
+  color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;transition:all .2s;}
+.admin-tab.active{color:var(--green);border-bottom-color:var(--green);}
+.admin-panel{display:none;padding:20px 24px 28px;}
+.admin-panel.active{display:block;}
+
+/* Markup bar */
+.markup-bar{display:flex;align-items:center;gap:12px;background:#111;border:1px solid var(--border);
+  border-radius:10px;padding:14px 16px;margin-bottom:20px;flex-wrap:wrap;}
+.markup-bar label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:700;white-space:nowrap;}
+.markup-input{width:80px;padding:8px 10px;background:var(--black);border:1.5px solid var(--border);
+  border-radius:7px;color:var(--green);font-size:18px;font-weight:700;text-align:center;font-family:'Barlow Condensed',sans-serif;}
+.markup-input:focus{outline:none;border-color:var(--green);}
+.markup-note{font-size:12px;color:var(--muted);flex:1;}
+.btn-recalc{background:var(--green);color:#000;border:none;border-radius:7px;padding:9px 16px;
+  font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap;}
+
+/* Rim group */
+.rim-group{margin-bottom:24px;}
+.rim-heading{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:var(--amber);
+  letter-spacing:1px;padding:8px 12px;background:rgba(245,158,11,0.08);border-left:3px solid var(--amber);
+  border-radius:0 6px 6px 0;margin-bottom:10px;}
+
+/* Stock table */
+.tbl-wrap{overflow-x:auto;border-radius:8px;border:1px solid var(--border);margin-bottom:8px;}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:680px;}
+thead tr{background:#111;}
+th{padding:9px 8px;text-align:left;font-size:9px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);font-weight:700;white-space:nowrap;border-bottom:1px solid var(--border);}
+td{padding:7px 8px;border-bottom:1px solid #1a1a1a;vertical-align:middle;}
+tr:last-child td{border-bottom:none;}
+tr.neg-gp{background:rgba(232,24,12,0.10);}
+tr.neg-gp td{color:#ff6b6b;}
+
+/* Table inputs */
+td input[type=text],td input[type=number]{
+  padding:5px 7px;font-size:12px;background:#0d0d0d;border:1px solid #2a2a2a;
+  border-radius:5px;color:#fff;width:100%;font-family:'DM Sans',sans-serif;}
+td input:focus{outline:none;border-color:var(--green);}
+td input.calc-field{color:var(--green);font-weight:600;}
+td input.neg{color:var(--red) !important;}
+td select{padding:5px 6px;font-size:12px;}
+
+.btn-del{background:transparent;border:1px solid #333;color:var(--muted);border-radius:5px;
+  padding:4px 8px;cursor:pointer;font-size:11px;transition:all .2s;}
+.btn-del:hover{border-color:var(--red);color:var(--red);}
+
+.btn-add-row{background:transparent;border:1.5px dashed var(--border);color:var(--muted);border-radius:8px;
+  padding:10px;width:100%;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;
+  margin-top:6px;transition:all .2s;}
+.btn-add-row:hover{border-color:var(--green);color:var(--green);}
+
+.action-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px;}
+.btn-save{background:var(--green);color:#000;border:none;border-radius:8px;padding:11px 24px;
+  font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:800;cursor:pointer;}
+.btn-save:hover{opacity:.85;}
+.save-msg{display:none;color:var(--green);font-size:13px;font-weight:600;}
+.btn-logout{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:6px;
+  padding:7px 14px;font-size:12px;cursor:pointer;transition:all .2s;margin-bottom:14px;}
+.btn-logout:hover{border-color:var(--red);color:var(--red);}
+
+/* CLIENT DB */
+.client-toolbar{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;}
+.btn-add-client{background:var(--blue);color:#fff;border:none;border-radius:8px;padding:10px 18px;
+  font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;cursor:pointer;}
+.btn-export{background:transparent;border:1.5px solid var(--green);color:var(--green);border-radius:8px;
+  padding:10px 18px;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;cursor:pointer;}
+.client-search{flex:1;min-width:160px;padding:10px 14px;background:var(--black);border:1.5px solid var(--border);
+  border-radius:8px;color:#fff;font-family:'DM Sans',sans-serif;font-size:14px;}
+.client-search:focus{outline:none;border-color:var(--blue);}
+
+.client-card{background:var(--black);border:1px solid var(--border);border-radius:10px;padding:14px 16px;
+  margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start;}
+.client-card:hover{border-color:#333;}
+.client-name{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;color:#fff;}
+.client-detail{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.6;}
+.client-detail span{color:#aaa;}
+.client-actions{display:flex;gap:6px;}
+.btn-edit-c{background:transparent;border:1px solid #333;color:var(--muted);border-radius:5px;padding:5px 10px;font-size:11px;cursor:pointer;}
+.btn-edit-c:hover{border-color:var(--blue);color:var(--blue);}
+
+/* Modal */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:100;align-items:center;justify-content:center;padding:20px;}
+.modal-bg.open{display:flex;}
+.modal{background:var(--charcoal);border:1px solid var(--border);border-radius:14px;padding:28px;width:100%;max-width:420px;animation:fadeIn .2s ease both;}
+.modal h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;color:#fff;margin-bottom:18px;}
+.modal-fields{display:flex;flex-direction:column;gap:12px;margin-bottom:20px;}
+.modal-actions{display:flex;gap:10px;}
+.btn-modal-save{flex:1;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:12px;
+  font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:800;cursor:pointer;}
+.btn-modal-cancel{background:transparent;border:1.5px solid var(--border);color:var(--muted);border-radius:8px;
+  padding:12px 20px;font-family:'DM Sans',sans-serif;font-size:14px;cursor:pointer;}
+
+.no-clients{text-align:center;padding:30px;color:var(--muted);font-size:14px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="logo-row">
+      <div class="logo-circle">🔵</div>
+      <div>
+        <div class="brand">TYREPRO DURBAN</div>
+        <div class="brand-sub">Durban's Tyre Professionals</div>
+      </div>
+    </div>
+    <div class="header-tag">Find your tyre size below — get an instant price &amp; quote! 🚗</div>
+    <div class="header-details">
+      <div class="hd-item">📍 23 Milne Street, Durban CBD</div>
+      <div class="hd-item">📱 <a href="https://wa.me/27793465118" style="color:inherit;text-decoration:none;">079 346 5118</a></div>
+      <div class="hd-item">📧 <a href="mailto:nevillechuraman123@gmail.com" style="color:inherit;text-decoration:none;">nevillechuraman123@gmail.com</a></div>
+    </div>
+  </div>
+
+  <div class="card-wrap">
+    <div class="tabs">
+      <div class="tab active" onclick="switchTab(&#39;quote&#39;)">💬 Get a Quote</div>
+      <div class="tab" onclick="switchTab(&#39;admin&#39;)">🔧 Admin</div>
+    </div>
+
+    <!-- ══════════════ QUOTE PANEL ══════════════ -->
+    <div class="panel active" id="panel-quote">
+      <div class="slabel">Step 1 — Select Your Tyre Size</div>
+      <div class="picker-box">
+        <div class="tyre-display" id="tyreDisplay">
+          <span class="accent">—</span> / <span class="accent">—</span> R<span class="accent">—</span>
+        </div>
+        <div class="size-row">
+          <div class="sel-g"><label>Width (mm)</label>
+            <select id="selW" onchange="onSizeChange()">
+              <option value="">Width</option>
+              <option>135</option><option>145</option><option>155</option><option>165</option>
+              <option>175</option><option>185</option><option>195</option><option>205</option>
+              <option>215</option><option>225</option><option>235</option><option>245</option>
+              <option>255</option><option>265</option><option>275</option><option>285</option>
+              <option>295</option><option>305</option><option>315</option>
+            </select>
+          </div>
+          <div class="sep">/</div>
+          <div class="sel-g"><label>Profile (%)</label>
+            <select id="selP" onchange="onSizeChange()">
+              <option value="">Profile</option>
+              <option>30</option><option>35</option><option>40</option><option>45</option>
+              <option>50</option><option>55</option><option>60</option><option>65</option>
+              <option>70</option><option>75</option><option>80</option>
+            </select>
+          </div>
+          <div class="sep">R</div>
+          <div class="sel-g"><label>Rim (inch)</label>
+            <select id="selR" onchange="onSizeChange()">
+              <option value="">Rim</option>
+              <option>13</option><option>14</option><option>15</option><option>16</option>
+              <option>17</option><option>18</option><option>19</option><option>20</option>
+              <option>21</option><option>22</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="stock-area" id="stockArea" style="display:none">
+        <div class="slabel">Step 2 — Available Tyres for Your Size</div>
+        <div class="stock-grid" id="stockGrid"></div>
+      </div>
+
+      <div class="selected-summary" id="selSummary">
+        <div class="ss-label">Your Selection</div>
+        <div class="ss-row">
+          <div class="ss-item" id="ssItem">—</div>
+          <div class="ss-price" id="ssPrice">R—</div>
+        </div>
+      </div>
+
+      <!-- QUANTITY -->
+      <div id="qtySection" style="display:none;margin-bottom:20px;">
+        <div class="slabel">Step 3 — How Many Tyres?</div>
+        <div style="background:var(--black);border:1px solid var(--border);border-radius:12px;padding:16px;">
+          <div class="qty-row">
+            <div class="qty-label">Quantity</div>
+            <div class="qty-controls">
+              <button class="qty-btn" onclick="changeQty(-1)">−</button>
+              <input type="number" class="qty-num" id="qtyInput" value="1" min="1" max="20" oninput="updateQuoteSummary()">
+              <button class="qty-btn" onclick="changeQty(1)">+</button>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-left:8px;">tyres</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICES -->
+      <div id="svcSection" style="display:none;margin-bottom:20px;">
+        <div class="slabel">Step 4 — Add Services</div>
+        <div class="services-select">
+          <div class="svc-item">
+            <div class="svc-left">
+              <input type="checkbox" class="svc-check" id="svcFitting" checked="" disabled="">
+              <div>
+                <div class="svc-name">Tyre Fitting</div>
+                <div class="svc-note">Professional fitment per tyre</div>
+              </div>
+            </div>
+            <div class="svc-free">FREE</div>
+          </div>
+          <div class="svc-item">
+            <div class="svc-left">
+              <input type="checkbox" class="svc-check" id="svcBalancing" onchange="updateQuoteSummary()">
+              <div>
+                <div class="svc-name">Wheel Balancing</div>
+                <div class="svc-note">R50 per tyre</div>
+              </div>
+            </div>
+            <div class="svc-price">R50/tyre</div>
+          </div>
+          <div class="svc-item">
+            <div class="svc-left">
+              <input type="checkbox" class="svc-check" id="svcAlignment" onchange="updateQuoteSummary()">
+              <div>
+                <div class="svc-name">Wheel Alignment</div>
+                <div class="svc-note">Computerised alignment</div>
+              </div>
+            </div>
+            <div class="svc-price">R285</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUOTE SUMMARY -->
+      <div class="quote-summary" id="quoteSummary">
+        <div class="qs-title">📋 Your Quote Summary</div>
+        <div id="qsLines"></div>
+        <div class="qs-total">
+          <div class="qs-total-label">TOTAL INCL VAT</div>
+          <div class="qs-total-val" id="qsTotal">R0.00</div>
+        </div>
+      </div>
+
+      <div class="slabel" id="step3Label" style="display:none">Step 5 — Your Details</div>
+      <div class="form-stack" id="contactForm" style="display:none">
+        <div class="field"><label>Full Name <span class="req">*</span></label>
+          <input type="text" id="inName" placeholder="e.g. John Dlamini"></div>
+        <div class="field"><label>WhatsApp / Cell Number <span class="req">*</span></label>
+          <input type="tel" id="inPhone" placeholder="e.g. 082 555 0123"></div>
+        <div class="field"><label>Email (optional)</label>
+          <input type="email" id="inEmail" placeholder="you@email.com"></div>
+        <div class="field"><label>Any other info?</label>
+          <textarea id="inNote" placeholder="e.g. Need 2 tyres, Toyota Corolla 2019"></textarea></div>
+      </div>
+
+      <div id="prefSection" style="display:none">
+        <div class="slabel">Step 6 — How Should We Reach You?</div>
+        <div class="pref-row">
+          <div class="pref-btn active" id="prefWA" onclick="setPref(&#39;whatsapp&#39;)">
+            <span class="pi">💬</span>WhatsApp Me</div>
+          <div class="pref-btn" id="prefEM" onclick="setPref(&#39;email&#39;)">
+            <span class="pi">📧</span>Email Me</div>
+        </div>
+      </div>
+
+      <button class="btn-submit" id="btnSubmit" onclick="submitEnquiry()" disabled="">
+        🔥 GET MY QUOTE
+      </button>
+      <div class="foot">TyrePro Durban · We reply within the hour</div>
+    </div>
+
+    <!-- SUCCESS -->
+    <div class="success" id="successArea">
+      <div class="s-icon">✅</div>
+      <div class="s-title">Enquiry Sent!</div>
+      <p class="s-sub">Thanks <strong id="sName"></strong>! We received your request for:</p>
+      <div class="s-size" id="sSize"></div>
+      <p class="s-sub" id="sMsg"></p>
+      
+      <a id="waBtn" href="file:///C:/Users/PC/Downloads/nevs-tyres-v2-clean.html#" target="_blank" style="display:none;margin-bottom:14px;width:100%;
+        background:#25D366;color:#fff;padding:14px 28px;border-radius:8px;text-align:center;
+        font-family:&#39;Barlow Condensed&#39;,sans-serif;font-size:18px;font-weight:800;text-decoration:none;">
+        💬 Send WhatsApp Message to TyrePro Durban
+      </a>
+      <button class="btn-again" onclick="resetForm()">Submit Another Enquiry</button>
+    </div>
+
+    <!-- ══════════════ ADMIN PANEL ══════════════ -->
+    <div class="panel" id="panel-admin">
+
+      <!-- LOGIN -->
+      <div class="admin-login" id="adminLogin">
+        <div class="admin-title">Admin Login</div>
+        <div class="admin-sub">TyrePro Durban management portal.</div>
+        <div class="field" style="margin-bottom:14px">
+          <label>Password</label>
+          <input type="password" id="adminPass" placeholder="Enter password" onkeydown="if(event.key===&#39;Enter&#39;)doLogin()">
+        </div>
+        <button class="btn-submit" style="font-size:16px" onclick="doLogin()">🔐 LOGIN</button>
+        <div style="color:var(--red);font-size:13px;margin-top:10px;display:none" id="loginErr">Incorrect password.</div>
+      </div>
+
+      <!-- ADMIN CONTENT -->
+      <div class="admin-content" id="adminContent">
+        <div style="padding:16px 24px 0;display:flex;justify-content:flex-end">
+          <button class="btn-logout" onclick="doLogout()">← Logout</button>
+        </div>
+
+        <!-- Admin sub-tabs -->
+        <div class="admin-tabs">
+          <div class="admin-tab active" onclick="switchAdminTab(&#39;stock&#39;)">📦 Stock &amp; Pricing</div>
+          <div class="admin-tab" onclick="switchAdminTab(&#39;clients&#39;)">👥 Client Database</div>
+        </div>
+
+        <!-- ── STOCK TAB ── -->
+        <div class="admin-panel active" id="atab-stock">
+
+          <!-- Global markup bar -->
+          <div class="markup-bar">
+            <label>Markup %</label>
+            <input type="number" class="markup-input" id="globalMarkup" value="15" min="0" max="100">
+            <span class="markup-note">Cost ÷ (1 − markup%) × 1.15 VAT</span>
+            <button class="btn-recalc" onclick="applyGlobalMarkup()">Apply to All</button>
+          </div>
+
+          <!-- Rim groups rendered here -->
+          <div id="rimGroups"></div>
+
+          <div class="action-row">
+            <button class="btn-save" onclick="saveStock()">💾 Save All Changes</button>
+            <div class="save-msg" id="saveMsg">✓ Saved!</div>
+          </div>
+        </div>
+
+        <!-- ── CLIENTS TAB ── -->
+        <div class="admin-panel" id="atab-clients">
+          <div class="client-toolbar">
+            <button class="btn-add-client" onclick="openClientModal(null)">+ Add Client</button>
+            <button class="btn-export" onclick="exportClients()">⬇ Export CSV</button>
+            <input class="client-search" id="clientSearch" placeholder="Search name / phone / email..." oninput="renderClients()">
+          </div>
+          <div id="clientList"></div>
+        </div>
+
+      </div><!-- /adminContent -->
+    </div><!-- /panel-admin -->
+  </div><!-- /card-wrap -->
+</div><!-- /wrap -->
+
+<!-- CLIENT MODAL -->
+<div class="modal-bg" id="clientModal">
+  <div class="modal">
+    <h3 id="modalTitle">Add Client</h3>
+    <div class="modal-fields">
+      <div class="field"><label>Full Name <span class="req">*</span></label>
+        <input type="text" id="mName" placeholder="e.g. Sipho Dlamini"></div>
+      <div class="field"><label>Cell / WhatsApp <span class="req">*</span></label>
+        <input type="tel" id="mPhone" placeholder="e.g. 082 555 0123"></div>
+      <div class="field"><label>Email Address</label>
+        <input type="email" id="mEmail" placeholder="you@email.com"></div>
+      <div class="field"><label>Tyre Sizes Enquired</label>
+        <input type="text" id="mTyres" placeholder="e.g. 205/55R16, 185/65R15"></div>
+      <div class="field"><label>Notes</label>
+        <textarea id="mNotes" placeholder="Vehicle, preferences, etc."></textarea></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-modal-save" onclick="saveClient()">Save Client</button>
+      <button class="btn-modal-cancel" onclick="closeClientModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─── CONFIG ───────────────────────────────────────────────
+const WA_NUMBER  = '27793465118';
+const YOUR_EMAIL = 'nevillechuraman123@gmail.com';
+const ADMIN_PASS = 'TyrePro2024!';
+const TIER_LABELS = {budget:'Budget',mid:'Mid-Range',premium:'Premium'};
+const TIER_BADGES = {budget:'badge-budget',mid:'badge-mid',premium:'badge-premium'};
+
+// ─── DEFAULT STOCK (sorted by rim) ────────────────────────
+const DEFAULT_STOCK = [
+  {size:"155/70R13", brand:"Royal Black / Imports", cost:431, tier:"budget", overrideSell:650},
+  {size:"155/65R13", brand:"Royal Black / Imports", cost:431, tier:"budget", overrideSell:650},
+  {size:"165/65R13", brand:"Royal Black / Imports", cost:450, tier:"budget", overrideSell:670},
+  {size:"165/60R14", brand:"Imports / Sonix / Royal Black", cost:440, tier:"budget", overrideSell:660},
+  {size:"165/65R14", brand:"Imports / Sonix / Royal Black", cost:470, tier:"budget", overrideSell:690},
+  {size:"165/65R14", brand:"Imports / Sonix / Royal Black", cost:501, tier:"budget", overrideSell:730},
+  {size:"165/65R14", brand:"Continental Eco Cont 5", cost:1100, tier:"premium", overrideSell:1450},
+  {size:"165/70R14", brand:"Imports / Sonix / Royal Black", cost:440, tier:"budget", overrideSell:660},
+  {size:"175/65R14", brand:"Imports / Sonix / Royal Black", cost:450, tier:"budget", overrideSell:670},
+  {size:"175/65R14", brand:"Continental Eco Contact 3", cost:1055, tier:"premium", overrideSell:1427},
+  {size:"175/65R14", brand:"Sumitumo BC10", cost:697, tier:"mid", overrideSell:960},
+  {size:"175/70R14", brand:"Royal Black / Imports", cost:488, tier:"budget", overrideSell:715},
+  {size:"175/70R14", brand:"Dunlop Touring R1", cost:944, tier:"mid", overrideSell:1240},
+  {size:"175/70R14", brand:"Continental Premium Contact 2", cost:1476, tier:"premium", overrideSell:1997},
+  {size:"185/60R14", brand:"Imports / Sonix / Royal Black", cost:497, tier:"budget", overrideSell:730},
+  {size:"185/60R14", brand:"Goodyear Efficient Grip", cost:762, tier:"premium", overrideSell:1030},
+  {size:"185/60R14", brand:"Sumitumo BC10", cost:717, tier:"mid", overrideSell:990},
+  {size:"185/65R14", brand:"Imports / Sonix / Royal Black", cost:500, tier:"budget", overrideSell:730},
+  {size:"185/65R14", brand:"Dunlop Touring R1", cost:840, tier:"mid", overrideSell:1150},
+  {size:"185/65R14", brand:"Dunlop Touring", cost:840, tier:"mid", overrideSell:1120},
+  {size:"185/70R14", brand:"Royal Black / Imports", cost:550, tier:"budget", overrideSell:785},
+  {size:"185/70R14", brand:"Continental Premium 5", cost:1025, tier:"premium", overrideSell:1350},
+  {size:"185/70R14", brand:"Dunlop Touring R1", cost:906, tier:"mid", overrideSell:1195},
+  {size:"185R14C", brand:"Imports - Sonix / Royal Commercial", cost:930, tier:"budget", overrideSell:1258},
+  {size:"185R14C", brand:"Dunlop SP Van01", cost:1275, tier:"mid", overrideSell:1640},
+  {size:"185R14C", brand:"ContiVanContact 100", cost:1530, tier:"premium", overrideSell:2000},
+  {size:"185/60R15", brand:"Imports - Sonix / Anchee / Royal Black", cost:530, tier:"budget", overrideSell:760},
+  {size:"185/65R15", brand:"Imports - Sonix / Anchee / Royal Black", cost:520, tier:"budget", overrideSell:750},
+  {size:"195/45R16", brand:"Imports - Royal Black/Sonix/Anchee", cost:636, tier:"budget", overrideSell:890},
+  {size:"195/45R16", brand:"Apollo Alnac", cost:976, tier:"budget", overrideSell:1290},
+  {size:"195/50R15", brand:"Imports - Sonix / Anchee / Royal Black", cost:563, tier:"mid", overrideSell:800},
+  {size:"195/50R15", brand:"Dunlop FM800A", cost:820, tier:"mid", overrideSell:1100},
+  {size:"195/50R15", brand:"Continental Premium Contact 5", cost:1268, tier:"premium", overrideSell:1716},
+  {size:"195/50R15", brand:"Sumitumo BC100", cost:1082, tier:"mid", overrideSell:1425},
+  {size:"195/55R15", brand:"Imports - Sonix / Anchee / Royal Black", cost:565, tier:"budget", overrideSell:800},
+  {size:"195/55R15", brand:"Royal Black", cost:572, tier:"mid", overrideSell:808},
+  {size:"195/55R15", brand:"Dunlop FM800A", cost:1031, tier:"mid", overrideSell:1350},
+  {size:"195/55R15", brand:"Goodyear Efficient Grip", cost:1452, tier:"premium", overrideSell:1870},
+  {size:"195/55R16", brand:"Imports - Anchee/Royal Black/Sonix", cost:650, tier:"budget", overrideSell:900},
+  {size:"195/55R16", brand:"Apollo Alnac 4G", cost:1010, tier:"mid", overrideSell:1340},
+  {size:"195/55R16", brand:"Continental Premium Contact 5", cost:1878, tier:"premium", overrideSell:2541},
+  {size:"195/60R15", brand:"Imports - Sonix / Anchee / Royal Black", cost:578, tier:"budget", overrideSell:820},
+  {size:"195/60R15", brand:"Dunlop FM800A", cost:1006, tier:"mid", overrideSell:1310},
+  {size:"195/60R15", brand:"Continental Premium Contact 5", cost:1520, tier:"premium", overrideSell:2056},
+  {size:"195/60R15", brand:"Sumitumo BC100", cost:978, tier:"mid", overrideSell:1290},
+  {size:"195/65R15", brand:"Sonix", cost:580, tier:"budget", overrideSell:817},
+  {size:"195/65R15", brand:"Continental Premium Contact 2", cost:1180, tier:"premium", overrideSell:1596},
+  {size:"195/65R15", brand:"Dunlop FM800A", cost:934, tier:"mid", overrideSell:1230},
+  {size:"195/65R15", brand:"Sailun Atrezzo", cost:715, tier:"budget", overrideSell:1000},
+  {size:"195/70R15C", brand:"Imports - Sonix / Anchee / Royal Black", cost:888, tier:"budget", overrideSell:1201},
+  {size:"195/70R15C", brand:"Conti Van Contact 100H 8PR", cost:1575, tier:"premium", overrideSell:2131},
+  {size:"195/70R15C", brand:"Dunlop Endura 8PR", cost:1459, tier:"mid", overrideSell:1890},
+  {size:"195R15C", brand:"Imports - Royal Black / Sonix / Anchee", cost:980, tier:"budget", overrideSell:1326},
+  {size:"195R15C", brand:"Dunlop LT-SP11", cost:1564, tier:"mid", overrideSell:1970},
+  {size:"195R15C", brand:"Sailun VX2 Commercial", cost:1130, tier:"budget", overrideSell:1490},
+  {size:"195R15C", brand:"Dunlop Vantrek WSW", cost:1846, tier:"mid", overrideSell:2350},
+  {size:"205/40R17", brand:"Imports - Sonix/Royal Black", cost:669, tier:"budget", overrideSell:950},
+  {size:"205/40R17", brand:"Dunlop FM800", cost:1046, tier:"mid", overrideSell:1380},
+  {size:"205/45R16", brand:"Imports - Sonix/Royal Black", cost:850, tier:"budget", overrideSell:1150},
+  {size:"205/45R16", brand:"Goodyear Efficient Grip", cost:1950, tier:"premium", overrideSell:2450},
+  {size:"205/45R16", brand:"Dunlop FM800A", cost:1649, tier:"mid", overrideSell:2150},
+  {size:"205/45R17", brand:"Imports - Sonix/Royal Black", cost:1192, tier:"budget", overrideSell:1613},
+  {size:"205/45R17", brand:"Apollo Aspire", cost:1143, tier:"mid", overrideSell:1480},
+  {size:"205/45R17", brand:"Sailun Atrezzo", cost:775, tier:"budget", overrideSell:1080},
+  {size:"205/50R17", brand:"Imports - Sonix/Royal Black", cost:789, tier:"budget", overrideSell:1067},
+  {size:"205/50R17", brand:"Goodyear Efficient Grip 2", cost:1969, tier:"premium", overrideSell:2664},
+  {size:"205/55R16", brand:"Imports - Sonix/Anchee/Royal Black", cost:602, tier:"budget", overrideSell:850},
+  {size:"205/55R16", brand:"Royal Black", cost:607, tier:"mid", overrideSell:850},
+  {size:"205/55R16", brand:"Dunlop FM800A", cost:1046, tier:"mid", overrideSell:1390},
+  {size:"205/55R16", brand:"Firestone FS100", cost:1087, tier:"mid", overrideSell:1450},
+  {size:"205/55R16", brand:"Continental Premium Contact 5", cost:1285, tier:"premium", overrideSell:1739},
+  {size:"205/55R16", brand:"Goodyear Efficient Grip", cost:1250, tier:"premium", overrideSell:1650},
+  {size:"205/55R16", brand:"Continental Premium Contact SSR Runflat", cost:1862, tier:"premium", overrideSell:2519},
+  {size:"205/55R16", brand:"Bridgestone T005", cost:1721, tier:"premium", overrideSell:2190},
+  {size:"205/65R16", brand:"Imports - Anchee/Royal Black", cost:809, tier:"budget", overrideSell:1095},
+  {size:"205/65R16", brand:"Dunlop AT5", cost:1647, tier:"mid", overrideSell:2120},
+  {size:"205/65R16", brand:"Dunlop FM800", cost:1685, tier:"mid", overrideSell:2160},
+  {size:"205/65R16C", brand:"Imports Commercial", cost:985, tier:"budget", overrideSell:1300},
+  {size:"205/65R16C", brand:"Sonix", cost:830, tier:"budget", overrideSell:1150},
+  {size:"205/70R15", brand:"Imports - Anchee / Sonix / Royal Black", cost:900, tier:"budget", overrideSell:1218},
+  {size:"205/70R15", brand:"Continental World Contact 4x4", cost:1635, tier:"premium", overrideSell:2212},
+  {size:"205/70R15", brand:"Dunlop AT5", cost:1490, tier:"mid", overrideSell:1950},
+  {size:"205/70R15", brand:"Goodyear Wrangler ADV", cost:1559, tier:"premium", overrideSell:2030},
+  {size:"205/80R16", brand:"Dunlop Grandrek", cost:1780, tier:"mid", overrideSell:2270},
+  {size:"205/80R16", brand:"Goodyear Wrangler ATF", cost:1775, tier:"premium", overrideSell:2290},
+  {size:"205/80R16C", brand:"Imports - Anchee/Royal Black", cost:1166, tier:"budget", overrideSell:1578},
+  {size:"205/80R16C", brand:"Conti World Contact 4x4", cost:1695, tier:"premium", overrideSell:2170},
+  {size:"215/40R17", brand:"Imports - Sonix/Anchee", cost:790, tier:"mid", overrideSell:1090},
+  {size:"215/45R17", brand:"Continental Sport Contact 5", cost:1847, tier:"premium", overrideSell:2499},
+  {size:"215/45R17", brand:"Goodyear Efficient Grip", cost:1467, tier:"premium", overrideSell:1910},
+  {size:"215/45R17", brand:"Dunlop FM800", cost:1526, tier:"mid", overrideSell:1960},
+  {size:"215/45R18", brand:"Imports - Royal Black/Sonix", cost:1023, tier:"budget", overrideSell:1384},
+  {size:"215/45R18", brand:"Goodyear Efficient Grip", cost:2079, tier:"premium", overrideSell:2650},
+  {size:"215/60R17", brand:"Imports - Sonix/Anchee", cost:890, tier:"budget", overrideSell:1190},
+  {size:"215/60R17", brand:"Sonix", cost:890, tier:"budget", overrideSell:1190},
+  {size:"215/70R15", brand:"Sonix HT", cost:820, tier:"budget", overrideSell:1250},
+  {size:"215/70R15", brand:"Imports - Royal Black / Sonix / Anchee", cost:973, tier:"budget", overrideSell:1316},
+  {size:"215/70R15", brand:"ContiVanContact 8PR", cost:2124, tier:"premium", overrideSell:2690},
+  {size:"215/70R15", brand:"Dunlop LT36", cost:2198, tier:"mid", overrideSell:2800},
+  {size:"215/75R15", brand:"Anchee AT", cost:1050, tier:"budget", overrideSell:1390},
+  {size:"215/75R15", brand:"General Grabber AT3", cost:1850, tier:"premium", overrideSell:2380},
+  {size:"215/75R15", brand:"Imports - Royal Black / Sonix / Anchee", cost:1020, tier:"budget", overrideSell:1380},
+  {size:"225/40R18", brand:"Imports - Royal Sport/Sonix", cost:796, tier:"budget", overrideSell:1077},
+  {size:"225/40R18", brand:"Conti Sport Cont 5", cost:1520, tier:"premium", overrideSell:2010},
+  {size:"225/40R18", brand:"Import Runflats", cost:1299, tier:"budget", overrideSell:1750},
+  {size:"225/40R18", brand:"Efficient Grip Performance", cost:1425, tier:"premium", overrideSell:1928},
+  {size:"225/40R18", brand:"Conti Sport 5 SSR Runflats", cost:2396, tier:"premium", overrideSell:3242},
+  {size:"225/45R17", brand:"Imports - Royal Black/Sonix", cost:760, tier:"mid", overrideSell:1054},
+  {size:"225/45R17", brand:"Continental Sport Cont 3 MO", cost:1616, tier:"premium", overrideSell:2186},
+  {size:"225/45R17", brand:"Conti Sport Cont 5", cost:1521, tier:"premium", overrideSell:1990},
+  {size:"225/45R17", brand:"Dunlop FM800", cost:1259, tier:"mid", overrideSell:1650},
+  {size:"225/45R17", brand:"Firestone FS100", cost:1333, tier:"budget", overrideSell:1750},
+  {size:"225/45R18", brand:"Imports Runflats", cost:1580, tier:"budget", overrideSell:2150},
+  {size:"225/45R18", brand:"Imports - Royal/Sonix", cost:873, tier:"budget", overrideSell:1190},
+  {size:"225/45R18", brand:"Bridgestone T005 MOE", cost:2166, tier:"premium", overrideSell:2850},
+  {size:"225/55R17", brand:"Imports - Royal Black/Sonix", cost:989, tier:"budget", overrideSell:1338},
+  {size:"225/55R17", brand:"Apollo Aspire", cost:1506, tier:"mid", overrideSell:1990},
+  {size:"225/55R17", brand:"Import Runflats", cost:2012, tier:"budget", overrideSell:2630},
+  {size:"225/55R18", brand:"Imports - Sonix/Royal Black/Anchee", cost:932, tier:"budget", overrideSell:1261},
+  {size:"225/55R18", brand:"General Grabber GT", cost:2042, tier:"premium", overrideSell:2650},
+  {size:"225/60R17", brand:"Imports - PowerCity/Sonix", cost:883, tier:"budget", overrideSell:1190},
+  {size:"225/60R17", brand:"Conti Cross Contact LX", cost:2209, tier:"premium", overrideSell:2795},
+  {size:"225/60R17", brand:"Goodyear Eagle ASY5", cost:1953, tier:"premium", overrideSell:2495},
+  {size:"225/60R18", brand:"Sonix HT", cost:1109, tier:"budget", overrideSell:1470},
+  {size:"225/65R17", brand:"Imports - Royal Sport/Sonix", cost:1011, tier:"budget", overrideSell:1368},
+  {size:"225/65R17", brand:"Conti Cross Contact LX2", cost:2176, tier:"premium", overrideSell:2750},
+  {size:"225/65R17", brand:"Bridgestone Alenza 001", cost:2251, tier:"premium", overrideSell:2850},
+  {size:"225/70R15", brand:"Anchee LT", cost:1000, tier:"budget", overrideSell:1350},
+  {size:"225/70R15", brand:"Dunlop SP Van01", cost:1789, tier:"mid", overrideSell:2270},
+  {size:"225/70R15", brand:"ContiVanContact 100", cost:2110, tier:"premium", overrideSell:2690},
+  {size:"225/35R19", brand:"Imports - Royal Black/Anchee", cost:1380, tier:"budget", overrideSell:1867},
+  {size:"225/35R19", brand:"Goodyear Eagle ASY6", cost:2639, tier:"budget", overrideSell:3350},
+  {size:"235/55R17", brand:"Imports - Royal/Sonix/Anchee", cost:1021, tier:"budget", overrideSell:1381},
+  {size:"235/55R17", brand:"Apollo Aspire 4G", cost:1614, tier:"mid", overrideSell:2150},
+  {size:"235/55R17", brand:"Bridgestone TUR6", cost:2775, tier:"premium", overrideSell:3490},
+  {size:"235/55R18", brand:"Anchee", cost:980, tier:"budget", overrideSell:1350},
+  {size:"235/60R18", brand:"Imports - Royal Black/Sonix", cost:1254, tier:"budget", overrideSell:1697},
+  {size:"235/60R18", brand:"Pirelli Scorpion Verde", cost:2837, tier:"premium", overrideSell:3750},
+  {size:"235/60R18", brand:"Bridgestone TUR6", cost:2802, tier:"premium", overrideSell:3680},
+  {size:"235/65R17", brand:"Imports - Royal/Sonix/Anchee", cost:1148, tier:"budget", overrideSell:1553},
+  {size:"235/65R17", brand:"General Grabber AT3", cost:2332, tier:"premium", overrideSell:2950},
+  {size:"235/65R17", brand:"Goodyear Wrangler ADV", cost:2472, tier:"premium", overrideSell:3200},
+  {size:"245/40R18", brand:"Imports Runflats", cost:1649, tier:"budget", overrideSell:2180},
+  {size:"245/40R18", brand:"Imports - Royal Black/Sonix/Anchee", cost:996, tier:"budget", overrideSell:1348},
+  {size:"245/40R18", brand:"Bridgestone T005 MOE", cost:2504, tier:"premium", overrideSell:3180},
+  {size:"245/70R16", brand:"Goodyear Wrangler ADV", cost:2073, tier:"premium", overrideSell:2650},
+  {size:"245/70R16", brand:"Import OWL - Royal Black/Anchee", cost:1211, tier:"budget", overrideSell:1638},
+  {size:"245/70R16", brand:"Firestone Destination AT", cost:1956, tier:"mid", overrideSell:2470},
+  {size:"245/75R15", brand:"Imports - Royal Black/Sonix/Anchee", cost:1420, tier:"budget", overrideSell:1921},
+  {size:"245/75R15", brand:"Dunlop Trakgrip", cost:1959, tier:"mid", overrideSell:2490},
+  {size:"245/75R15", brand:"Firestone Destination AT", cost:2067, tier:"premium", overrideSell:2650},
+  {size:"255/35R18", brand:"Imports - Royal Black/Sonix", cost:940, tier:"budget", overrideSell:1272},
+  {size:"255/35R18", brand:"Imports Runflats", cost:1948, tier:"budget", overrideSell:2500},
+  {size:"255/45R19", brand:"Sonix", cost:1145, tier:"budget", overrideSell:1550},
+  {size:"255/60R18", brand:"Sonix H/T", cost:1100, tier:"budget", overrideSell:1550},
+  {size:"255/70R16", brand:"Sailun AT4S", cost:1370, tier:"mid", overrideSell:1790},
+  {size:"265/60R18", brand:"General Grabber AT3", cost:2475, tier:"premium", overrideSell:3190},
+  {size:"265/60R18", brand:"BF Goodrich ATKO3", cost:3992, tier:"premium", overrideSell:5090},
+  {size:"265/60R18", brand:"Dunlop AT25", cost:1875, tier:"mid", overrideSell:2450},
+  {size:"265/60R18", brand:"Sailun Terramax OWL", cost:1747, tier:"premium", overrideSell:2320},
+  {size:"265/65R17", brand:"Sailun Terramax RT", cost:1650, tier:"premium", overrideSell:2190},
+  {size:"265/65R17", brand:"General Grabber AT3", cost:2375, tier:"premium", overrideSell:2990},
+  {size:"265/65R17", brand:"Bridgestone Dueler AT002", cost:2089, tier:"premium", overrideSell:2690},
+  {size:"265/65R17", brand:"BF Goodrich ATKO3", cost:4065, tier:"premium", overrideSell:5180},
+  {size:"265/65R17", brand:"Bridgestone D693", cost:1836, tier:"premium", overrideSell:2390},
+  {size:"265/65R18", brand:"Sailun AT71", cost:1720, tier:"mid", overrideSell:2250},
+  {size:"265/70R16", brand:"BFG ATKO3", cost:4186, tier:"premium", overrideSell:5320},
+  {size:"265/70R16", brand:"General Grabber AT3", cost:2465, tier:"premium", overrideSell:3250},
+  {size:"265/70R16", brand:"Sailun Terrmax AT4S", cost:1821, tier:"budget", overrideSell:2400},
+  {size:"275/30R19", brand:"Anchee", cost:1195, tier:"budget", overrideSell:1650},
+  {size:"275/55R20", brand:"Sailun AT4S", cost:1790, tier:"mid", overrideSell:2450},
+  {size:"275/55R20", brand:"Sonix AT", cost:1640, tier:"budget", overrideSell:2450},
+  {size:"285/70R17", brand:"Sailun Terramax RT", cost:2790, tier:"budget", overrideSell:3580},
+];
+
+// ─── STATE ────────────────────────────────────────────────
+let stockData   = DEFAULT_STOCK.map(t=>({...t})); // Always use baked-in stock
+let clientData  = JSON.parse(localStorage.getItem('tyreProClients') || '[]');
+let editingClientIdx = null;
+let selectedTyre = null;
+let contactPref  = 'whatsapp';
+
+// ─── PRICING HELPERS ──────────────────────────────────────
+function calcSell(cost, markupPct) {
+  if(!cost || cost<=0) return 0;
+  return Math.round((cost / (1 - markupPct/100)) * 1.15 * 100) / 100;
+}
+function calcCostVat(cost)  { return Math.round(cost * 1.15 * 100)/100; }
+function calcProfit(sell, costVat) { return Math.round((sell - costVat)*100)/100; }
+function calcGP(profit, sell) { return sell>0 ? Math.round((profit/sell)*10000)/100 : 0; }
+function getRim(size) {
+  const m = size.match(/R(\d+)/i);
+  return m ? parseInt(m[1]) : 99;
+}
+function fmt(n) { return 'R' + parseFloat(n).toLocaleString('en-ZA',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+
+// ─── QUOTE: SIZE CHANGE ───────────────────────────────────
+function onSizeChange(){
+  const w=document.getElementById('selW').value;
+  const p=document.getElementById('selP').value;
+  const r=document.getElementById('selR').value;
+  document.getElementById('tyreDisplay').innerHTML=
+    `<span class="accent">${w||'—'}</span> / <span class="accent">${p||'—'}</span> R<span class="accent">${r||'—'}</span>`;
+  const full = (w&&p&&r) ? `${w}/${p}R${r}` : null;
+  if(!full){
+    ['stockArea','step3Label','contactForm','prefSection','selSummary','qtySection','svcSection','quoteSummary'].forEach(id=>
+      document.getElementById(id).style.display='none');
+    document.getElementById('btnSubmit').disabled=true;
+    selectedTyre=null; return;
+  }
+  renderStock(full);
+}
+function renderStock(size){
+  const matches = stockData.filter(t=>t.size===size);
+  const markup  = parseFloat(document.getElementById('globalMarkup')?.value||15);
+  document.getElementById('stockArea').style.display='block';
+  document.getElementById('selSummary').style.display='none';
+  selectedTyre=null;
+  const grid=document.getElementById('stockGrid');
+  if(!matches.length){
+    grid.innerHTML=`<div class="no-stock"><p>We don't have instant pricing for <strong style="color:#fff">${size}</strong> right now — but fill in your details below and we'll get you a quote ASAP! 💬</p></div>`;
+  } else {
+    grid.innerHTML=matches.map((t,i)=>{
+      const sell = t.overrideSell != null ? t.overrideSell : calcSell(t.cost, markup);
+      return `<div class="stock-card" id="sc${i}" onclick="selectTyre(${i},'${t.brand} ${size}',${sell})">
+        <div class="sel-dot" id="sd${i}"></div>
+        <div class="stock-info">
+          <div class="stock-brand">${t.brand}</div>
+          <div class="stock-meta">${size}</div>
+          <span class="badge ${TIER_BADGES[t.tier]||'badge-budget'}">${TIER_LABELS[t.tier]||t.tier}</span>
+        </div>
+        <div class="stock-price-col">
+          <div class="stock-price">${fmt(sell)}</div>
+          <div class="stock-price-note">per tyre incl VAT</div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+  document.getElementById('qtySection').style.display='block';
+  document.getElementById('svcSection').style.display='block';
+  ['step3Label','contactForm','prefSection'].forEach(id=>document.getElementById(id).style.display='block');
+  updateQuoteSummary();
+  document.getElementById('btnSubmit').disabled=false;
+}
+function selectTyre(idx,label,price){
+  document.querySelectorAll('.stock-card').forEach(c=>c.classList.remove('selected'));
+  document.getElementById(`sc${idx}`).classList.add('selected');
+  selectedTyre={label,price};
+  const ss=document.getElementById('selSummary');
+  ss.style.display='block';
+  document.getElementById('ssItem').textContent=label;
+  document.getElementById('ssPrice').textContent=fmt(price);
+  document.getElementById('quoteSummary').style.display='block';
+  updateQuoteSummary();
+}
+function setPref(p){
+  contactPref=p;
+  document.getElementById('prefWA').classList.toggle('active',p==='whatsapp');
+  document.getElementById('prefEM').classList.toggle('active',p==='email');
+}
+function submitEnquiry(){
+  const w=document.getElementById('selW').value,p=document.getElementById('selP').value,r=document.getElementById('selR').value;
+  const name=document.getElementById('inName').value.trim();
+  const phone=document.getElementById('inPhone').value.trim();
+  const email=document.getElementById('inEmail').value.trim();
+  const note=document.getElementById('inNote').value.trim();
+  if(!name){alert('Please enter your name.');return;}
+  if(!phone){alert('Please enter your cell number.');return;}
+  const full=`${w}/${p}R${r}`;
+
+  // Get qty and services
+  const qty       = parseInt(document.getElementById('qtyInput').value)||1;
+  const bal       = document.getElementById('svcBalancing').checked;
+  const align     = document.getElementById('svcAlignment').checked;
+  const tyreTotal = selectedTyre ? selectedTyre.price * qty : 0;
+  const balTotal  = bal ? 50 * qty : 0;
+  const alignTotal= align ? 285 : 0;
+  const grandTotal= tyreTotal + balTotal + alignTotal;
+  const tyreLine  = selectedTyre ? `${selectedTyre.label} x${qty} — R${tyreTotal.toLocaleString('en-ZA',{minimumFractionDigits:2})}` : full;
+
+  // Build services lines for WhatsApp
+  let svcLines = `• Tyre Fitting x${qty}: FREE\n`;
+  if(bal) svcLines += `• Wheel Balancing x${qty}: R${balTotal.toLocaleString('en-ZA',{minimumFractionDigits:2})}\n`;
+  if(align) svcLines += `• Wheel Alignment: R285.00\n`;
+
+  // WhatsApp message to Neville
+  const msg=`🔵 *TYREPRO DURBAN – Quote Request*\n\n`+
+    `👤 *Name:* ${name}\n`+
+    `📱 *Cell:* ${phone}\n`+
+    (email?`📧 *Email:* ${email}\n`:'')+
+    `\n🔧 *Tyre:* ${tyreLine}\n`+
+    `📦 *Services:*\n${svcLines}`+
+    `💰 *TOTAL: R${grandTotal.toLocaleString('en-ZA',{minimumFractionDigits:2})}*\n`+
+    (note?`📝 *Notes:* ${note}\n`:'')+
+    `\n_Sent via TyrePro Durban Quote Form_`;
+
+  // Build WhatsApp URL to open after
+  const waURL = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+  if(email){
+    const btn=document.getElementById('btnSubmit');
+    btn.textContent='⏳ SENDING QUOTE...';
+    btn.disabled=true;
+
+    const templateParams={
+      to_name:     name,
+      to_email:    email,
+      tyre_size:   full,
+      tyre_brand:  selectedTyre ? selectedTyre.label : full,
+      quantity:    qty,
+      tyre_total:  'R'+tyreTotal.toLocaleString('en-ZA',{minimumFractionDigits:2}),
+      fitting:     'FREE',
+      balancing:   bal ? 'R'+balTotal.toLocaleString('en-ZA',{minimumFractionDigits:2}) : 'Not selected',
+      alignment:   align ? 'R285.00' : 'Not selected',
+      grand_total: 'R'+grandTotal.toLocaleString('en-ZA',{minimumFractionDigits:2}),
+      customer_phone: phone,
+      notes:       note||'None',
+    };
+
+    // Send email via REST API
+    console.log('Attempting EmailJS send to:', email);
+    fetch('https://api.emailjs.com/api/v1.0/email/send', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        service_id:      'service_dguxtcq',
+        template_id:     'template_yh9x7bb',
+        user_id:         '8JLApu8xN7n4dVGWr',
+        template_params: templateParams
+      })
+    })
+    .then(function(res){
+      document.getElementById('btnSubmit').textContent='🔥 GET MY QUOTE';
+      document.getElementById('btnSubmit').disabled=false;
+      res.text().then(function(txt){
+        console.log('EmailJS response:', res.status, txt);
+        if(res.ok){
+          showSuccess(name,full,true,waURL);
+        } else {
+          alert('EmailJS Error ' + res.status + ': ' + txt);
+          showSuccess(name,full,false,waURL);
+        }
+      });
+    })
+    .catch(function(err){
+      console.error('Fetch error:', err);
+      alert('Network error: ' + err.message);
+      document.getElementById('btnSubmit').textContent='🔥 GET MY QUOTE';
+      document.getElementById('btnSubmit').disabled=false;
+      showSuccess(name,full,false,waURL);
+    });
+  } else {
+    // No email — show success then open WhatsApp
+    showSuccess(name,full,false,waURL);
+  }
+
+  // Save to client DB
+  if(name && phone){
+    clientData.push({id:Date.now(),name,phone,email,tyres:full,notes:note,date:new Date().toLocaleDateString('en-ZA')});
+    localStorage.setItem('tyreProClients',JSON.stringify(clientData));
+  }
+}
+
+function showSuccess(name,full,emailSent,waURL){
+  document.getElementById('btnSubmit').textContent='🔥 GET MY QUOTE';
+  document.getElementById('btnSubmit').disabled=false;
+  document.getElementById('panel-quote').style.display='none';
+  const successArea = document.getElementById('successArea');
+  successArea.style.display='block';
+  document.getElementById('sName').textContent=name;
+  document.getElementById('sSize').textContent=selectedTyre?selectedTyre.label:full;
+  // Set WhatsApp button
+  const waBtn=document.getElementById('waBtn');
+  if(waBtn){waBtn.href=waURL;waBtn.style.display='block';}
+  document.getElementById('sMsg').textContent=emailSent
+    ?'✅ A professional quote has been emailed to you! Check your inbox.'
+    :'Your enquiry has been received! Click below to send your WhatsApp message.';
+  // Show WhatsApp button instead of auto-opening
+  var waBtnEl = document.getElementById('waBtn');
+  if(waBtnEl){ waBtnEl.href=waURL; waBtnEl.style.display='block'; }
+}
+function resetForm(){
+  document.getElementById('panel-quote').style.display='block';
+  document.getElementById('successArea').style.display='none';
+  ['selW','selP','selR'].forEach(id=>document.getElementById(id).value='');
+  ['inName','inPhone','inEmail','inNote'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('tyreDisplay').innerHTML=`<span class="accent">—</span> / <span class="accent">—</span> R<span class="accent">—</span>`;
+  ['stockArea','selSummary','qtySection','svcSection','quoteSummary','step3Label','contactForm','prefSection'].forEach(id=>document.getElementById(id).style.display='none');
+  document.getElementById('btnSubmit').disabled=true;
+  selectedTyre=null; setPref('whatsapp');
+}
+
+// ─── QUANTITY ─────────────────────────────────────────────
+function changeQty(delta){
+  const inp = document.getElementById('qtyInput');
+  let val = parseInt(inp.value)||1;
+  val = Math.max(1, Math.min(20, val + delta));
+  inp.value = val;
+  updateQuoteSummary();
+}
+
+// ─── QUOTE SUMMARY ────────────────────────────────────────
+function updateQuoteSummary(){
+  if(!selectedTyre){
+    document.getElementById('quoteSummary').style.display='none';
+    return;
+  }
+  const qty    = parseInt(document.getElementById('qtyInput').value)||1;
+  const bal    = document.getElementById('svcBalancing').checked;
+  const align  = document.getElementById('svcAlignment').checked;
+  const tyreTotal   = selectedTyre.price * qty;
+  const balTotal    = bal ? 50 * qty : 0;
+  const alignTotal  = align ? 285 : 0;
+  const grandTotal  = tyreTotal + balTotal + alignTotal;
+
+  let lines = `
+    <div class="qs-line">
+      <span class="qs-line-label">${selectedTyre.label} × ${qty}</span>
+      <span class="qs-line-val">R${tyreTotal.toLocaleString('en-ZA',{minimumFractionDigits:2})}</span>
+    </div>
+    <div class="qs-line">
+      <span class="qs-line-label">Tyre Fitting × ${qty}</span>
+      <span class="qs-line-free">FREE</span>
+    </div>`;
+  if(bal) lines += `
+    <div class="qs-line">
+      <span class="qs-line-label">Wheel Balancing × ${qty}</span>
+      <span class="qs-line-val">R${balTotal.toLocaleString('en-ZA',{minimumFractionDigits:2})}</span>
+    </div>`;
+  if(align) lines += `
+    <div class="qs-line">
+      <span class="qs-line-label">Wheel Alignment</span>
+      <span class="qs-line-val">R285.00</span>
+    </div>`;
+
+  document.getElementById('qsLines').innerHTML = lines;
+  document.getElementById('qsTotal').textContent = 'R'+grandTotal.toLocaleString('en-ZA',{minimumFractionDigits:2});
+  document.getElementById('quoteSummary').style.display='block';
+}
+
+// ─── TAB SWITCHING ────────────────────────────────────────
+function switchTab(t){
+  document.querySelectorAll('.tab').forEach((el,i)=>el.classList.toggle('active',['quote','admin'][i]===t));
+  document.getElementById('panel-quote').classList.toggle('active',t==='quote');
+  document.getElementById('panel-admin').classList.toggle('active',t==='admin');
+  document.getElementById('successArea').style.display='none';
+  if(t==='quote') document.getElementById('panel-quote').style.display='block';
+}
+function switchAdminTab(t){
+  document.querySelectorAll('.admin-tab').forEach((el,i)=>el.classList.toggle('active',['stock','clients'][i]===t));
+  document.getElementById('atab-stock').classList.toggle('active',t==='stock');
+  document.getElementById('atab-clients').classList.toggle('active',t==='clients');
+  if(t==='clients') renderClients();
+}
+
+// ─── ADMIN AUTH ───────────────────────────────────────────
+function doLogin(){
+  if(document.getElementById('adminPass').value===ADMIN_PASS){
+    document.getElementById('adminLogin').style.display='none';
+    document.getElementById('adminContent').style.display='block';
+    renderRimGroups();
+  } else {
+    document.getElementById('loginErr').style.display='block';
+  }
+}
+function doLogout(){
+  document.getElementById('adminLogin').style.display='block';
+  document.getElementById('adminContent').style.display='none';
+  document.getElementById('adminPass').value='';
+}
+
+// ─── STOCK ADMIN ──────────────────────────────────────────
+function applyGlobalMarkup(){
+  renderRimGroups();
+}
+
+function renderRimGroups(){
+  const markup = parseFloat(document.getElementById('globalMarkup').value)||15;
+  const rims = [...new Set(stockData.map(t=>getRim(t.size)))].sort((a,b)=>a-b);
+  const container = document.getElementById('rimGroups');
+  container.innerHTML = rims.map(rim => {
+    const items = stockData.map((t,i)=>({...t,idx:i})).filter(t=>getRim(t.size)===rim);
+    return `
+      <div class="rim-group">
+        <div class="rim-heading">🔘 ${rim}" Rim</div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr>
+              <th>Size</th><th>Brand / Description</th><th>Tier</th>
+              <th>Cost ex VAT (R)</th><th>Cost incl VAT (R)</th>
+              <th>Rand Profit (R)</th><th>GP %</th><th>Sell Price incl VAT (R)</th>
+              <th></th>
+            </tr></thead>
+            <tbody>
+              ${items.map(t=>renderStockRow(t,markup)).join('')}
+            </tbody>
+          </table>
+        </div>
+        <button class="btn-add-row" onclick="addRow(${rim})">+ Add ${rim}" Tyre</button>
+      </div>`;
+  }).join('');
+
+  // Add new rim group button
+  container.innerHTML += `<button class="btn-add-row" style="margin-top:8px" onclick="addNewRim()">+ Add Different Rim Size</button>`;
+}
+
+function renderStockRow(t, markup){
+  const sell    = t.overrideSell != null ? t.overrideSell : calcSell(t.cost, markup);
+  const costVat = calcCostVat(t.cost);
+  const profit  = calcProfit(sell, costVat);
+  const gp      = calcGP(profit, sell);
+  const neg     = profit < 0;
+  return `<tr id="row-${t.idx}" class="${neg?'neg-gp':''}">
+    <td><input type="text" value="${t.size}" style="width:90px"
+      onchange="stockData[${t.idx}].size=this.value;scheduleRerender()"/></td>
+    <td><input type="text" value="${t.brand}"
+      onchange="stockData[${t.idx}].brand=this.value"/></td>
+    <td><select onchange="stockData[${t.idx}].tier=this.value">
+      <option value="budget" ${t.tier==='budget'?'selected':''}>Budget</option>
+      <option value="mid" ${t.tier==='mid'?'selected':''}>Mid</option>
+      <option value="premium" ${t.tier==='premium'?'selected':''}>Premium</option>
+    </select></td>
+    <td><input type="number" value="${t.cost}" style="width:80px"
+      onchange="stockData[${t.idx}].cost=+this.value;stockData[${t.idx}].overrideSell=null;scheduleRerender()"/></td>
+    <td><input type="text" class="calc-field" value="${fmt(costVat)}" readonly style="width:90px;background:transparent;border-color:#1a1a1a"/></td>
+    <td><input type="number" class="calc-field ${neg?'neg':''}" value="${profit.toFixed(2)}" style="width:80px"
+      onchange="onProfitChange(${t.idx},+this.value)"/></td>
+    <td><input type="text" class="calc-field ${neg?'neg':''}" value="${gp.toFixed(1)}%" readonly style="width:60px;background:transparent;border-color:#1a1a1a"/></td>
+    <td><input type="number" class="calc-field" value="${sell.toFixed(2)}" style="width:90px"
+      onchange="onSellChange(${t.idx},+this.value)"/></td>
+    <td><button class="btn-del" onclick="delRow(${t.idx})">✕</button></td>
+  </tr>`;
+}
+
+function onProfitChange(idx, newProfit){
+  const costVat = calcCostVat(stockData[idx].cost);
+  const newSell = Math.round((costVat + newProfit)*100)/100;
+  stockData[idx].overrideSell = newSell;
+  scheduleRerender();
+}
+function onSellChange(idx, newSell){
+  stockData[idx].overrideSell = newSell;
+  scheduleRerender();
+}
+
+let rerenderTimer = null;
+function scheduleRerender(){ clearTimeout(rerenderTimer); rerenderTimer=setTimeout(renderRimGroups,600); }
+
+function addRow(rim){
+  stockData.push({size:`000/00R${rim}`, brand:'New Brand', cost:0, tier:'budget'});
+  renderRimGroups();
+  // scroll to new row
+  const rows=document.querySelectorAll('tr[id^="row-"]');
+  if(rows.length) rows[rows.length-1].scrollIntoView({behavior:'smooth',block:'center'});
+}
+function addNewRim(){
+  const r=prompt('Enter rim size (number only, e.g. 16):');
+  if(!r||isNaN(r)) return;
+  stockData.push({size:`000/00R${r}`, brand:'New Brand', cost:0, tier:'budget'});
+  renderRimGroups();
+}
+function delRow(idx){
+  if(confirm('Remove this tyre?')){ stockData.splice(idx,1); renderRimGroups(); }
+}
+function saveStock(){
+  localStorage.setItem('tyreProStock',JSON.stringify(stockData));
+  const m=document.getElementById('saveMsg');
+  m.style.display='block'; setTimeout(()=>m.style.display='none',2500);
+}
+
+// ─── CLIENT DATABASE ──────────────────────────────────────
+function renderClients(){
+  const q=(document.getElementById('clientSearch')?.value||'').toLowerCase();
+  const filtered=clientData.filter(c=>
+    c.name.toLowerCase().includes(q)||
+    (c.phone||'').includes(q)||
+    (c.email||'').toLowerCase().includes(q)
+  );
+  const list=document.getElementById('clientList');
+  if(!filtered.length){
+    list.innerHTML=`<div class="no-clients">${q?'No clients match your search.':'No clients yet. Enquiries will be saved automatically!'}</div>`;
+    return;
+  }
+  list.innerHTML=filtered.map((c,i)=>`
+    <div class="client-card">
+      <div>
+        <div class="client-name">${c.name}</div>
+        <div class="client-detail">
+          📱 <span>${c.phone||'—'}</span> &nbsp;
+          📧 <span>${c.email||'—'}</span><br>
+          🔧 <span>${c.tyres||'—'}</span> &nbsp;
+          📅 <span>${c.date||''}</span>
+          ${c.notes?`<br>📝 <span>${c.notes}</span>`:''}
+        </div>
+      </div>
+      <div class="client-actions">
+        <button class="btn-edit-c" onclick="openClientModal(${clientData.indexOf(c)})">✏</button>
+        <button class="btn-del" onclick="delClient(${clientData.indexOf(c)})">✕</button>
+      </div>
+    </div>`).join('');
+}
+function openClientModal(idx){
+  editingClientIdx=idx;
+  const c=idx!=null?clientData[idx]:{};
+  document.getElementById('modalTitle').textContent=idx!=null?'Edit Client':'Add Client';
+  document.getElementById('mName').value=c.name||'';
+  document.getElementById('mPhone').value=c.phone||'';
+  document.getElementById('mEmail').value=c.email||'';
+  document.getElementById('mTyres').value=c.tyres||'';
+  document.getElementById('mNotes').value=c.notes||'';
+  document.getElementById('clientModal').classList.add('open');
+}
+function closeClientModal(){
+  document.getElementById('clientModal').classList.remove('open');
+  editingClientIdx=null;
+}
+function saveClient(){
+  const name=document.getElementById('mName').value.trim();
+  const phone=document.getElementById('mPhone').value.trim();
+  if(!name){alert('Name is required.');return;}
+  if(!phone){alert('Phone is required.');return;}
+  const entry={
+    id:editingClientIdx!=null?clientData[editingClientIdx].id:Date.now(),
+    name, phone,
+    email:document.getElementById('mEmail').value.trim(),
+    tyres:document.getElementById('mTyres').value.trim(),
+    notes:document.getElementById('mNotes').value.trim(),
+    date:editingClientIdx!=null?clientData[editingClientIdx].date:new Date().toLocaleDateString('en-ZA')
+  };
+  if(editingClientIdx!=null) clientData[editingClientIdx]=entry;
+  else clientData.push(entry);
+  localStorage.setItem('tyreProClients',JSON.stringify(clientData));
+  closeClientModal();
+  renderClients();
+}
+function delClient(idx){
+  if(confirm('Remove this client?')){ clientData.splice(idx,1); localStorage.setItem('tyreProClients',JSON.stringify(clientData)); renderClients(); }
+}
+function exportClients(){
+  if(!clientData.length){alert('No clients to export yet.');return;}
+  const hdr='Name,Phone,Email,Tyre Sizes,Notes,Date Added\n';
+  const rows=clientData.map(c=>[c.name,c.phone,c.email,c.tyres,c.notes,c.date].map(v=>`"${(v||'').replace(/"/g,'""')}"`).join(',')).join('\n');
+  const blob=new Blob([hdr+rows],{type:'text/csv'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='nevs-tyres-clients.csv';
+  a.click();
+}
+</script>
+
+
+</body></html>
